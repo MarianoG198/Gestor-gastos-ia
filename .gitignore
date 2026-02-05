@@ -1,0 +1,18 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Base de datos local (para que tu repositorio esté limpio)
+*.db
+
+# Archivos de configuración sensible (¡IMPORTANTE!)
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuración de VS Code
+.vscode/
